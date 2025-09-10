@@ -1,0 +1,93 @@
+p {
+    color:beige;
+    text-align: center;
+}
+
+body {
+    background-image: url("../slike/pozadina.png");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/*POZADINA REGISTRACIJE*/
+#div1 {
+    font-family: sans-serif;
+    background-color: rgb(177, 198, 236);
+}
+
+#h1 {
+    font-size:50px; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; text-align: center;
+}
+#igra {
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; text-align: center;
+}
+
+#uvod {
+font-size:30px;
+}
+
+#igrap1 {
+font-size:25px;
+}
+
+#igrap2 {
+font-size:25px;
+}
+
+#rezultat {
+  color: rgb(90, 57, 57); font-size: 24px; font-weight: bold; 
+}
+
+#poruka {
+    font-size: 30px; text-align: left;
+}
+
+#brojtekst {
+    color:antiquewhite; font-size: 20px;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width:100%;
+    height: 40px;
+    background-color: rgba(0, 0, 50, 0.7);;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 2px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    z-index: 100;
+
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: antiquewhite;
+    text-decoration: none;
+    padding: 10px;
+    display:block;
+}
+
+#Naslovnica {
+    color: white;
+}
+
+#Omeni {
+    color: white;
+}
+
+#Pogodibroj {
+    color: white;
+}
+
+.nav-link:hover {
+    color: lightblue;
+    transition: 0.3s;
+}

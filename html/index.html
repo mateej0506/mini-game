@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <meta charset="UTF-8">
+
+        <title>Pogodi broj</title>
+        <link rel="stylesheet" href="../css/style.css">
+    </head>
+    <body> 
+        <h1 id="h1">Pogodi broj</h1>
+        <nav>
+            <ul>
+                <li><a class="nav-link" id="Naslovnica" href="#Naslovnica">Naslovnica</a></li>
+                <li><a class="nav-link" id="Pogodi broj" href="#Pogodibroj">Pogodi broj</a></li>
+            </ul>
+        </nav>
+        <div id=div1><h2>Registriraj se!</h2>
+            <form>
+                <label for="firstname"> Ime: </label>
+                <input type="text" id="firstname" name="firstname"><br>
+                <label for="lastname"> Prezime: </label>
+                <input type="text" id="lastname" name="lastname"><br>
+                <input type="button" id="registriraj" value="Registriraj se">
+            </form>
+        </div>
+        <p id="poruka"></p>
+        <div id="igra">
+            <p id="uvod"><b>Zamislio sam neki broj od 1 do 100, a ti probaj pogodit koji je to broj!</b> </p>
+            <p id="igrap1"> Nakon tvog pokušaja, reći ću ti jel tvoj broj veći ili manji od zamišljenog. </p>
+            <p id="igrap2"> Zamislio sam! Probaj pogodit što sam zamislio. </p>
+            
+                <label for="broj" id="brojtekst"> Broj upisi ovdje-> </label>
+                <input type="number" id="broj" name="broj">
+                <input type="button" id="pogodi" name="pogodi" value="Pogodi!"><br>
+            
+            <p id="rezultat" ></p>
+
+        </div>
+
+
+        <script src="../js/game.js"></script>
+
+
+    </body>
+</html>
