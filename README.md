@@ -31,3 +31,4 @@ Future Plans:
 -User registration and login system
 -Store results in a database (backend – Node.js or Rails)
 -Improved design and animations
+-Working navbar
